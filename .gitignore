@@ -1,0 +1,72 @@
+# -----------------------------
+# Terraform
+# -----------------------------
+# Local .terraform directories
+**/.terraform/*
+**/.terraform.lock.hcl
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Terraform variable files
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform plan output
+*.plan
+
+# Sensitive environment files
+.env
+.env.*
+
+# -----------------------------
+# AWS / Cloud Credentials
+# -----------------------------
+.aws/
+*.pem
+*.key
+*.crt
+*.cer
+*credentials*
+*secret*
+
+# -----------------------------
+# IDE / Editor files
+# -----------------------------
+# VSCode
+.vscode/
+# IntelliJ IDEA / JetBrains
+.idea/
+*.iml
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+# Logs
+*.log
+
+# -----------------------------
+# Node / Python / Misc
+# -----------------------------
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.class
+
+# -----------------------------
+# Backup / Temporary Files
+# -----------------------------
+*.bak
+*.tmp
+*.swp
+*.swo
+*.orig
